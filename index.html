@@ -314,6 +314,7 @@
     groups.sort((a, b) => String(b.latest).localeCompare(String(a.latest)));
     return groups;
   }
+  
 
   function verdict(counts, n) {
     if (counts.yes / n >= 0.7) return { label: 'Usually yes', cls: 'yes' };
